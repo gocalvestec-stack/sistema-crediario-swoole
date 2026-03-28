@@ -665,3 +665,4 @@ $totalPago = (int)($pdo->query("SELECT COUNT(*) total FROM pessoas WHERE status_
     </div>
 </body>
 </html>
+php servidor.php
