@@ -1,0 +1,9 @@
+{
+    "name": "gocalvestec/crediario-swoole",
+    "require": {
+        "php": ">=8.2"
+    },
+    "scripts": {
+        "start": "php server.php"
+    }
+}
